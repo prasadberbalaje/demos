@@ -1,0 +1,370 @@
+/* Main CSS for Meditation Theme */
+
+/* Import base styles from style.css */
+@import url('./style.css');
+
+/* Additional styles for enhanced components */
+
+/* Page-specific styles */
+.page-template-default .entry-header {
+    text-align: center;
+    padding: 2rem 0;
+    background: var(--gradient-primary);
+    color: white;
+    margin-bottom: 3rem;
+}
+
+.page-template-default .entry-title {
+    color: white;
+    margin-bottom: 0;
+}
+
+.page-template-default .entry-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Blog styles */
+.blog .site-main,
+.archive .site-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.post {
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.post-thumbnail img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.entry-content,
+.entry-summary {
+    padding: 2rem;
+}
+
+.entry-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.entry-meta a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.entry-meta a:hover {
+    color: var(--primary-color);
+}
+
+/* Comments */
+.comments-area {
+    max-width: 800px;
+    margin: 3rem auto 0;
+    padding: 0 2rem;
+}
+
+.comment-list {
+    list-style: none;
+}
+
+.comment {
+    background: var(--background-light);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.comment-author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    border-radius: 50%;
+}
+
+.comment-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+}
+
+.comment-form input,
+.comment-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-family: inherit;
+}
+
+.comment-form input:focus,
+.comment-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(107, 115, 255, 0.1);
+}
+
+/* Sidebar */
+.sidebar {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    height: fit-content;
+}
+
+.widget {
+    margin-bottom: 2rem;
+}
+
+.widget:last-child {
+    margin-bottom: 0;
+}
+
+.widget-title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.widget ul {
+    list-style: none;
+}
+
+.widget ul li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.widget ul li:last-child {
+    border-bottom: none;
+}
+
+.widget ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.widget ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* Search form */
+.search-form {
+    position: relative;
+}
+
+.search-field {
+    width: 100%;
+    padding: 0.75rem 3rem 0.75rem 1rem;
+    border: 1px solid var(--border-light);
+    border-radius: 25px;
+    font-size: 0.875rem;
+}
+
+.search-submit {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Pagination */
+.posts-navigation,
+.post-navigation {
+    margin: 3rem 0;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.nav-previous,
+.nav-next {
+    flex: 1;
+}
+
+.nav-previous a,
+.nav-next a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-previous a:hover,
+.nav-next a:hover {
+    background: var(--secondary-color);
+    color: white;
+}
+
+/* Archive pages */
+.archive-header {
+    text-align: center;
+    padding: 3rem 0;
+    background: var(--gradient-primary);
+    color: white;
+    margin-bottom: 3rem;
+}
+
+.archive-title {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.archive-description {
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 404 page */
+.error-404 .site-main {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.error-404 .page-title {
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.error-404 .page-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+/* Accessibility */
+.screen-reader-text {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--text-dark);
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    z-index: 100000;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Print styles */
+@media print {
+    .site-header,
+    .site-footer,
+    .sidebar,
+    .timer-modal,
+    .header-actions {
+        display: none !important;
+    }
+    
+    .site-main {
+        margin-top: 0 !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+    }
+    
+    .page-break {
+        page-break-before: always;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #0000FF;
+        --text-dark: #000000;
+        --text-light: #000000;
+        --background-white: #FFFFFF;
+        --border-light: #000000;
+    }
+    
+    .btn-outline {
+        border-width: 3px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Dark mode support (if user prefers) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-dark: #F7FAFC;
+        --text-light: #CBD5E0;
+        --text-muted: #718096;
+        --background-light: #1A202C;
+        --background-white: #2D3748;
+        --border-light: #4A5568;
+    }
+    
+    .site-header {
+        background: rgba(45, 55, 72, 0.95);
+    }
+    
+    .feature-card,
+    .class-card,
+    .testimonial-card,
+    .post,
+    .sidebar {
+        background: var(--background-white);
+    }
+}
